@@ -34,7 +34,7 @@ The threshold measures signal amplitude. The resulting Windows volume depends on
 | Version | Peak threshold range | When to use it |
 | --- | --- | --- |
 | **0.1.1** | 1–100% of maximum amplitude, linear scale | When you want the full threshold range |
-| **0.1.1P** | 0.1.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
+| **0.1.1P** | 0.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
 
 Both versions show **1–100** on the slider. In 0.1.1P, those positions cover a quieter range. Position **50** corresponds to a threshold of about **1.54%** of maximum amplitude in 0.1.1P and **50%** in 0.1.1.
 
