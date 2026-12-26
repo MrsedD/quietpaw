@@ -30,14 +30,21 @@ The threshold measures signal amplitude. The resulting Windows volume depends on
 - **Position the panel.** Drag it, keep it on top, or dock it to the taskbar.
 - **Choose how it starts.** In **Settings**, you can start QuietPaw with Windows and separately choose whether the limiter turns on when the app launches.
 
+## Release 0.1.3
+
+The release includes two ZIPs, each with Standard and P builds. See [release notes](./Release-v0.1.3.md).
+
+- **C#** fixes repeated attenuation caused by rounded volume updates from YASB.
+- **C++ x64** is experimental. In the idle test, private working set was about 3.2 MiB versus 7.6 MiB for C#. Some controls and dialog frames differ visually. See [C++ source and build instructions](./C%2B%2B%20release/README.md).
+
 ## Choose a version
 
 | Version | Peak threshold range | When to use it |
 | --- | --- | --- |
-| **0.1.2** | 1–100% of maximum amplitude, linear scale | When you want the full threshold range |
-| **0.1.2P** | 0.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
+| **0.1.3** | 1–100% of maximum amplitude, linear scale | When you want the full threshold range |
+| **0.1.3P** | 0.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
 
-Both versions show **1–100** on the slider. In 0.1.2P, those positions cover a quieter range. Position **50** corresponds to a threshold of about **1.54%** of maximum amplitude in 0.1.2P and **50%** in 0.1.2.
+Both versions show **1–100** on the slider. In 0.1.3P, those positions cover a quieter range. Position **50** corresponds to a threshold of about **1.54%** of maximum amplitude in 0.1.3P and **50%** in 0.1.3.
 
 ## Interface languages
 
@@ -51,7 +58,7 @@ Both versions show **1–100** on the slider. In 0.1.2P, those positions cover a
 
 When switching builds, exit the running copy from the system tray first.
 
-**Platform:** Windows. Tested on Windows 10 22H2 with .NET Framework 4.8.1. QuietPaw uses Windows Core Audio.
+**Platform:** Windows. C# was tested on Windows 10 22H2 with .NET Framework 4.8.1. C++ requires Windows x64 with UCRT. QuietPaw uses Windows Core Audio.
 
 ## Credits
 
@@ -82,14 +89,21 @@ QuietPaw следит за пиками сигнала на выбранном �
 - **Режим окна.** Панель можно перетаскивать, закрепить поверх окон или привязать к панели задач.
 - **Настройки запуска.** В меню **Settings** можно включить запуск вместе с Windows и отдельно выбрать, должен ли ограничитель включаться при старте приложения.
 
+## Релиз 0.1.3
+
+Подготовлены два ZIP, в каждом обычная и P-версия. Подробнее в [описании релиза](./Release-v0.1.3.md).
+
+- **C#** исправляет повторное приглушение из-за округлённых значений громкости от YASB.
+- **C++ x64** — экспериментальная сборка. В простое приватная физическая память на стенде составила около 3,2 МиБ против 7,6 МиБ у C#. Есть визуальные отличия элементов и рамок диалогов. См. [исходники и инструкцию сборки](./C%2B%2B%20release/README.md).
+
 ## Какую версию выбрать
 
 У обеих версий одинаковые возможности. Отличается чувствительность шкалы порога.
 
 | Версия | Диапазон порога | Когда выбрать |
 | --- | --- | --- |
-| **0.1.2** | 1–100% максимальной амплитуды, линейная шкала | Если нужен полный диапазон порогов |
-| **0.1.2P** | 0,1–25% максимальной амплитуды, логарифмическая шкала | Если обычный диапазон для вас слишком высокий и нужна более точная настройка при низких пиках |
+| **0.1.3** | 1–100% максимальной амплитуды, линейная шкала | Если нужен полный диапазон порогов |
+| **0.1.3P** | 0,1–25% максимальной амплитуды, логарифмическая шкала | Если обычный диапазон для вас слишком высокий и нужна более точная настройка при низких пиках |
 
 Обе версии показывают на ползунке значения от **1 до 100**. В P-версии эти положения распределены по более тихому диапазону. Например, положение **50** соответствует пику около **1,54%** максимальной амплитуды, а в обычной версии — **50%**.
 
@@ -108,7 +122,7 @@ QuietPaw следит за пиками сигнала на выбранном �
 
 При переходе на другую сборку сначала закройте текущую через **Exit** в трее.
 
-**Платформа:** Windows. Проверено на Windows 10 22H2 с .NET Framework 4.8.1. Для работы со звуком QuietPaw использует Windows Core Audio.
+**Платформа:** Windows. C# проверен на Windows 10 22H2 с .NET Framework 4.8.1. Для C++ нужна Windows x64 с UCRT. Для работы со звуком QuietPaw использует Windows Core Audio.
 
 ## Благодарности
 
