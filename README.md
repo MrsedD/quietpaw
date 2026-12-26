@@ -23,6 +23,7 @@ The threshold measures signal amplitude. The resulting Windows volume depends on
 ## Features
 
 - **Adjust the threshold with the slider or keyboard.** Click the percentage to type a value. Press Enter to apply or Esc to cancel.
+- **Blue peak meter.** The bar beneath the threshold slider shows the audio peak while the limiter is on. Under **Settings → Level meter**, choose the incoming peak or the peak after attenuation by QuietPaw.
 - **Choose what to monitor.** Pick the default Windows output or a specific device. Monitor the highest peak across all channels or a single channel. QuietPaw adjusts the overall volume of the selected device.
 - **Save threshold presets.** Save the current threshold and give it a name such as Night or Day. Right-click a preset to rename or delete it. Deletion requires confirmation. Each preset stores only the threshold.
 - **Control QuietPaw from the system tray.** Open the panel, toggle the limiter, or exit from the cat icon.
@@ -33,10 +34,10 @@ The threshold measures signal amplitude. The resulting Windows volume depends on
 
 | Version | Peak threshold range | When to use it |
 | --- | --- | --- |
-| **0.1.1** | 1–100% of maximum amplitude, linear scale | When you want the full threshold range |
-| **0.1.1P** | 0.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
+| **0.1.2** | 1–100% of maximum amplitude, linear scale | When you want the full threshold range |
+| **0.1.2P** | 0.1–25% of maximum amplitude, logarithmic scale | When the standard range is too high and you want finer control at low peak levels |
 
-Both versions show **1–100** on the slider. In 0.1.1P, those positions cover a quieter range. Position **50** corresponds to a threshold of about **1.54%** of maximum amplitude in 0.1.1P and **50%** in 0.1.1.
+Both versions show **1–100** on the slider. In 0.1.2P, those positions cover a quieter range. Position **50** corresponds to a threshold of about **1.54%** of maximum amplitude in 0.1.2P and **50%** in 0.1.2.
 
 ## Interface languages
 
@@ -73,6 +74,7 @@ QuietPaw следит за пиками сигнала на выбранном �
 ## Возможности
 
 - **Порог с клавиатуры или ползунком.** Нажмите на число рядом с порогом и введите значение. Enter применяет его, Esc отменяет ввод.
+- **Синяя шкала пика.** Полоса под ползунком показывает пиковый уровень, пока ограничитель включён. В **Настройки → Шкала уровня** можно выбрать исходящий пик или пик с учётом приглушения QuietPaw.
 - **Выбор устройства вывода.** Можно следить за устройством Windows по умолчанию или выбрать конкретные наушники, колонки либо другой доступный выход.
 - **Выбор канала.** Можно учитывать самый громкий пик среди всех каналов или следить за одним каналом. Ограничение применяется к общей громкости выбранного устройства.
 - **Пресеты порога.** Сохраните текущий порог под названием «Пресет 1», «Пресет 2» и так далее. Например, можно сделать отдельные настройки «Ночной» и «Дневной». Правый клик по пресету открывает переименование и удаление с подтверждением. Из параметров звука пресет запоминает только порог.
@@ -86,8 +88,8 @@ QuietPaw следит за пиками сигнала на выбранном �
 
 | Версия | Диапазон порога | Когда выбрать |
 | --- | --- | --- |
-| **0.1.1** | 1–100% максимальной амплитуды, линейная шкала | Если нужен полный диапазон порогов |
-| **0.1.1P** | 0,1–25% максимальной амплитуды, логарифмическая шкала | Если обычный диапазон для вас слишком высокий и нужна более точная настройка при низких пиках |
+| **0.1.2** | 1–100% максимальной амплитуды, линейная шкала | Если нужен полный диапазон порогов |
+| **0.1.2P** | 0,1–25% максимальной амплитуды, логарифмическая шкала | Если обычный диапазон для вас слишком высокий и нужна более точная настройка при низких пиках |
 
 Обе версии показывают на ползунке значения от **1 до 100**. В P-версии эти положения распределены по более тихому диапазону. Например, положение **50** соответствует пику около **1,54%** максимальной амплитуды, а в обычной версии — **50%**.
 
