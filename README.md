@@ -10,13 +10,15 @@
   A Windows utility that turns down loud audio peaks and gradually restores the previous volume.
 </p>
 
+<p align="center">
+  <a href="#english">English</a> / <a href="#russian">Русский</a>
+</p>
+
 ## How it works
 
 QuietPaw monitors audio peaks on the selected output device. When a peak crosses the threshold, the app lowers that device's overall volume. Once the peak subsides, it gradually restores the previous level.
 
 The threshold measures signal amplitude. The resulting Windows volume depends on how far the peak exceeds that threshold and on the volume before QuietPaw stepped in.
-
-[English](#english) / [Русский](#russian)
 
 ## Features
 
